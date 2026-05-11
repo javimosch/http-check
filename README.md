@@ -17,3 +17,7 @@ http-check https://example.com
 
 ## License
 MIT — Javier Leandro Arancibia
+
+---
+
+This tool is a plugin for [supercli](https://github.com/javimosch/supercli) — an AI-friendly, config-driven dynamic CLI platform.
